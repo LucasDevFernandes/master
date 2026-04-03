@@ -1,0 +1,30 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SitePecasEletricas", "SitePecasEletricas.csproj", "{E1EF23C4-CE12-E39A-CA0F-B8958F208A73}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SitePecasEletricas.Tests", "..\SitePecasEletricas.Tests\SitePecasEletricas.Tests.csproj", "{8DB9000B-C7C8-4DD4-95A1-5B9E2B026D79}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E1EF23C4-CE12-E39A-CA0F-B8958F208A73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1EF23C4-CE12-E39A-CA0F-B8958F208A73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1EF23C4-CE12-E39A-CA0F-B8958F208A73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1EF23C4-CE12-E39A-CA0F-B8958F208A73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DB9000B-C7C8-4DD4-95A1-5B9E2B026D79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DB9000B-C7C8-4DD4-95A1-5B9E2B026D79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DB9000B-C7C8-4DD4-95A1-5B9E2B026D79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DB9000B-C7C8-4DD4-95A1-5B9E2B026D79}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C3AD3D16-3703-46C6-9104-37697048D491}
+	EndGlobalSection
+EndGlobal

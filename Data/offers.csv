@@ -1,0 +1,9 @@
+name,pieceName,voltage,power,connectorType,vehicleType,price,deliveryDays,sellerReputation,hasTechnicalDescription,sourceUrl
+Controlador 48V 1000W XT60,controlador,48 volts,1000 watts,xt60,bike,349.90,4,4.7,true,https://loja-exemplo-a.com/produto-1
+Controlador 48V 1000W Anderson,controlador,48V,1000W,anderson,moto,299.90,10,2.8,true,https://loja-exemplo-b.com/produto-2
+Carregador 48V DC P4,carregador,48V,200W,dc p4,bike,189.90,3,4.4,true,https://loja-exemplo-c.com/produto-3
+Bateria Litio 48V 20Ah,bateria,48V,960W,xt60,bike,1599.00,7,4.8,false,https://loja-exemplo-d.com/produto-4
+Bateria Litio 48V 20Ah Premium,bateria,48V,960W,xt60,bike,1750.00,2,4.9,true,https://loja-exemplo-e.com/produto-5
+Controlador 60V 1500W XT90,controlador,60V,1500W,xt90,moto,499.90,5,4.5,true,https://loja-exemplo-f.com/produto-6
+Controlador 36V 350W XT60,controlador,36V,350W,xt60,patinete,189.90,5,4.3,true,https://loja-exemplo-g.com/produto-7
+Bateria Litio 36V 10Ah,bateria,36V,360W,xt60,patinete,699.00,6,4.6,true,https://loja-exemplo-h.com/produto-8

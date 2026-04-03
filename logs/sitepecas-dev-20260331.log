@@ -1,0 +1,1152 @@
+[2026-03-31 22:45:13.086 -03:00 INF] Program SitePecasEletricas iniciando. Ambiente=Development Versao=.NET8.0.25
+[2026-03-31 22:45:13.666 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+[2026-03-31 22:45:13.802 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "part_offers" AS "p")
+[2026-03-31 22:45:13.865 -03:00 INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\Lucas Fernandes\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2026-03-31 22:45:13.920 -03:00 INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5212
+[2026-03-31 22:45:13.921 -03:00 INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+[2026-03-31 22:45:13.922 -03:00 INF] Microsoft.Hosting.Lifetime Hosting environment: Development
+[2026-03-31 22:45:13.924 -03:00 INF] Microsoft.Hosting.Lifetime Content root path: C:\SitePecasEletricas
+[2026-03-31 22:45:23.904 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Iniciando atualização do catálogo.
+[2026-03-31 22:45:23.907 -03:00 DBG] SitePecasEletricas.Services.ExternalCatalogApiService ExternalCatalogApi desabilitado por configuração. Nenhuma requisição será feita.
+[2026-03-31 22:45:23.908 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Usando fallback CSV: C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 22:45:23.910 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Iniciando importação CSV. Arquivo=C:\SitePecasEletricas\data/offers.csv SubstituirExistentes=true
+[2026-03-31 22:45:23.915 -03:00 DBG] SitePecasEletricas.Services.CatalogImportService CSV lido: 9 linhas (incluindo cabeçalho). Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 22:45:23.950 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM "part_offers" AS "p"
+[2026-03-31 22:45:23.977 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 22:45:24.114 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 22:45:24.121 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 22:45:24.125 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 22:45:24.127 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 22:45:24.130 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 22:45:24.132 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 22:45:24.134 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 22:45:24.136 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 22:45:24.147 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Catálogo anterior removido: 8 ofertas excluídas.
+[2026-03-31 22:45:24.171 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 10), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 22:45:24.182 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 8), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 22:45:24.185 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 5), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 20), @p4='?' (Size = 10), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 22:45:24.188 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 22:45:24.191 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 22:45:24.193 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 22:45:24.197 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 25), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 22:45:24.199 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 22:45:24.206 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Importação CSV concluída: 8/8 ofertas importadas. Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 22:45:24.207 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Catálogo atualizado via CSV: 8 ofertas em 301ms.
+[2026-03-31 22:45:24.209 -03:00 INF] SitePecasEletricas.Services.CacheService Removed 0 cache entries with prefix: search:
+[2026-03-31 22:45:24.210 -03:00 DBG] SitePecasEletricas.Services.CatalogRefreshService Cache de buscas invalidado após atualização do catálogo.
+[2026-03-31 22:45:24.212 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshHostedService Atualizacao periodica concluida com 8 registros.
+[2026-03-31 22:45:32.579 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/api/health - null null
+[2026-03-31 22:45:32.603 -03:00 WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware Failed to determine the https port for redirect.
+[2026-03-31 22:45:32.630 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas)'
+[2026-03-31 22:45:32.636 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Get", controller = "Health"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] Get() on controller SitePecasEletricas.Controllers.HealthController (SitePecasEletricas).
+[2026-03-31 22:45:32.641 -03:00 DBG] SitePecasEletricas.Controllers.HealthController GET /api/health verificado. IP=::1
+[2026-03-31 22:45:32.644 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type '<>f__AnonymousType13`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[2026-03-31 22:45:32.658 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas) in 16.9283ms
+[2026-03-31 22:45:32.661 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas)'
+[2026-03-31 22:45:32.663 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/api/health - 200 null application/json; charset=utf-8 85.1894ms
+[2026-03-31 22:45:54.866 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/parts/search - application/json 23
+[2026-03-31 22:45:54.871 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 22:45:54.876 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Search", controller = "Parts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IReadOnlyList`1[SitePecasEletricas.Models.PartOfferResult]] Search(SitePecasEletricas.Models.PartSearchRequest) on controller SitePecasEletricas.Controllers.PartsController (SitePecasEletricas).
+[2026-03-31 22:45:54.895 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=bateria VehicleType=null Voltage=null Power=null ConnectorType=null MaxPrice=null IP=::1
+[2026-03-31 22:45:54.899 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=bateria Veiculo=null Tensao=null Potencia=null Conector=null PrecoMax=null CacheKey=search:bateria|||||
+[2026-03-31 22:45:54.903 -03:00 DBG] SitePecasEletricas.Services.CacheService Cache miss: search:bateria|||||
+[2026-03-31 22:45:54.951 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 22:45:54.956 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Catalogo carregado: 8 ofertas disponíveis. CacheKey=search:bateria|||||
+[2026-03-31 22:45:54.958 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de compatibilidade: 3/8 ofertas. CacheKey=search:bateria|||||
+[2026-03-31 22:45:54.960 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de qualidade (reputacao >= 3): 2 ofertas. CacheKey=search:bateria|||||
+[2026-03-31 22:45:54.965 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca concluida: 2 resultados em 59ms. MelhorScore=0.262 MenorPreco=699.0 CacheKey=search:bateria|||||
+[2026-03-31 22:45:54.968 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 2 resultados para PieceName=bateria.
+[2026-03-31 22:45:54.969 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SitePecasEletricas.Models.PartOfferResult, SitePecasEletricas, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2026-03-31 22:45:54.983 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas) in 103.8969ms
+[2026-03-31 22:45:54.985 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 22:45:54.988 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/parts/search - 200 null application/json; charset=utf-8 121.3433ms
+[2026-03-31 22:48:08.598 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/api/health - null null
+[2026-03-31 22:48:08.604 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas)'
+[2026-03-31 22:48:08.605 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Get", controller = "Health"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] Get() on controller SitePecasEletricas.Controllers.HealthController (SitePecasEletricas).
+[2026-03-31 22:48:08.608 -03:00 DBG] SitePecasEletricas.Controllers.HealthController GET /api/health verificado. IP=::1
+[2026-03-31 22:48:08.609 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type '<>f__AnonymousType13`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[2026-03-31 22:48:08.611 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas) in 3.9245ms
+[2026-03-31 22:48:08.612 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas)'
+[2026-03-31 22:48:08.613 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/api/health - 200 null application/json; charset=utf-8 15.3559ms
+[2026-03-31 22:48:20.163 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 22:48:20.227 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 22:48:20.229 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 7935 text/html 65.2615ms
+[2026-03-31 22:48:20.242 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/styles.css - null null
+[2026-03-31 22:48:20.244 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/app.js - null null
+[2026-03-31 22:48:20.266 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/styles.css'. Physical path: 'C:\SitePecasEletricas\wwwroot\styles.css'
+[2026-03-31 22:48:20.270 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/styles.css - 200 8879 text/css 27.8828ms
+[2026-03-31 22:48:20.295 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/app.js'. Physical path: 'C:\SitePecasEletricas\wwwroot\app.js'
+[2026-03-31 22:48:20.297 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/app.js - 200 7144 text/javascript 53.3959ms
+[2026-03-31 22:48:44.858 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/parts/search - application/json 118
+[2026-03-31 22:48:44.863 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 22:48:44.864 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Search", controller = "Parts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IReadOnlyList`1[SitePecasEletricas.Models.PartOfferResult]] Search(SitePecasEletricas.Models.PartSearchRequest) on controller SitePecasEletricas.Controllers.PartsController (SitePecasEletricas).
+[2026-03-31 22:48:44.871 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=controlador VehicleType=bike Voltage=48V Power=1000W ConnectorType=xt60 MaxPrice=600 IP=::1
+[2026-03-31 22:48:44.874 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=controlador Veiculo=bike Tensao=48V Potencia=1000W Conector=xt60 PrecoMax=600 CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 22:48:44.877 -03:00 DBG] SitePecasEletricas.Services.CacheService Cache miss: search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 22:48:44.879 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 22:48:44.881 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Catalogo carregado: 8 ofertas disponíveis. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 22:48:44.882 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de compatibilidade: 1/8 ofertas. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 22:48:44.883 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de qualidade (reputacao >= 3): 1 ofertas. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 22:48:44.885 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de preco maximo (600): 1/1 ofertas. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 22:48:44.887 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca concluida: 1 resultados em 8ms. MelhorScore=0.009 MenorPreco=349.9 CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 22:48:44.889 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 1 resultados para PieceName=controlador.
+[2026-03-31 22:48:44.891 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SitePecasEletricas.Models.PartOfferResult, SitePecasEletricas, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2026-03-31 22:48:44.892 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas) in 25.3181ms
+[2026-03-31 22:48:44.894 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 22:48:44.895 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/parts/search - 200 null application/json; charset=utf-8 36.3687ms
+[2026-03-31 22:49:01.749 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 22:49:01.761 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 22:49:01.763 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 7935 text/html 14.5651ms
+[2026-03-31 22:49:01.794 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/styles.css - null null
+[2026-03-31 22:49:01.798 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/styles.css'. Physical path: 'C:\SitePecasEletricas\wwwroot\styles.css'
+[2026-03-31 22:49:01.806 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/styles.css - 200 8879 text/css 11.7867ms
+[2026-03-31 22:49:01.800 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/app.js - null null
+[2026-03-31 22:49:01.825 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/app.js'. Physical path: 'C:\SitePecasEletricas\wwwroot\app.js'
+[2026-03-31 22:49:01.829 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/app.js - 200 7144 text/javascript 29.3089ms
+[2026-03-31 22:49:02.287 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/favicon.ico - null null
+[2026-03-31 22:49:02.292 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/favicon.ico - 404 0 null 4.9545ms
+[2026-03-31 22:49:02.296 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5212/favicon.ico, Response status code: 404
+[2026-03-31 22:49:05.757 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/admin.html - null null
+[2026-03-31 22:49:05.898 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/admin.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\admin.html'
+[2026-03-31 22:49:05.900 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/admin.html - 200 9945 text/html 142.5979ms
+[2026-03-31 22:49:05.978 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/styles.css - null null
+[2026-03-31 22:49:06.028 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/styles.css'. Physical path: 'C:\SitePecasEletricas\wwwroot\styles.css'
+[2026-03-31 22:49:06.029 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/styles.css - 200 8879 text/css 51.6682ms
+[2026-03-31 22:49:17.959 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/api/health - null null
+[2026-03-31 22:49:17.963 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas)'
+[2026-03-31 22:49:17.964 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Get", controller = "Health"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] Get() on controller SitePecasEletricas.Controllers.HealthController (SitePecasEletricas).
+[2026-03-31 22:49:17.970 -03:00 DBG] SitePecasEletricas.Controllers.HealthController GET /api/health verificado. IP=::1
+[2026-03-31 22:49:17.974 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type '<>f__AnonymousType13`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[2026-03-31 22:49:17.977 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas) in 7.745ms
+[2026-03-31 22:49:17.979 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas)'
+[2026-03-31 22:49:17.981 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/api/health - 200 null application/json; charset=utf-8 22.8639ms
+[2026-03-31 22:53:21.380 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 22:53:21.415 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 22:53:21.417 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 7897 text/html 37.1781ms
+[2026-03-31 22:54:10.194 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 22:54:10.201 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 22:54:10.204 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 7897 text/html 9.3263ms
+[2026-03-31 22:54:10.277 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/app.js - null null
+[2026-03-31 22:54:10.283 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/app.js'. Physical path: 'C:\SitePecasEletricas\wwwroot\app.js'
+[2026-03-31 22:54:10.285 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/app.js - 200 7144 text/javascript 7.7423ms
+[2026-03-31 22:54:32.106 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 22:54:32.110 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware The file /index.html was not modified
+[2026-03-31 22:54:32.112 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 304 null text/html 6.3825ms
+[2026-03-31 22:54:42.606 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/parts/search - application/json 118
+[2026-03-31 22:54:42.610 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 22:54:42.613 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Search", controller = "Parts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IReadOnlyList`1[SitePecasEletricas.Models.PartOfferResult]] Search(SitePecasEletricas.Models.PartSearchRequest) on controller SitePecasEletricas.Controllers.PartsController (SitePecasEletricas).
+[2026-03-31 22:54:42.618 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=controlador VehicleType=bike Voltage=48V Power=1000W ConnectorType=xt60 MaxPrice=600 IP=::1
+[2026-03-31 22:54:42.621 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=controlador Veiculo=bike Tensao=48V Potencia=1000W Conector=xt60 PrecoMax=600 CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 22:54:42.624 -03:00 DBG] SitePecasEletricas.Services.CacheService Cache hit: search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 22:54:42.625 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 1 resultados para PieceName=controlador.
+[2026-03-31 22:54:42.626 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SitePecasEletricas.Models.PartOfferResult, SitePecasEletricas, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2026-03-31 22:54:42.628 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas) in 11.9475ms
+[2026-03-31 22:54:42.630 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 22:54:42.631 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/parts/search - 200 null application/json; charset=utf-8 25.7554ms
+[2026-03-31 23:22:42.848 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:22:42.866 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 23:22:42.869 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 8631 text/html 21.1362ms
+[2026-03-31 23:23:02.678 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:23:02.684 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 23:23:02.686 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 8631 text/html 7.5795ms
+[2026-03-31 23:23:23.021 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/parts/search - application/json 118
+[2026-03-31 23:23:23.026 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:23:23.028 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Search", controller = "Parts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IReadOnlyList`1[SitePecasEletricas.Models.PartOfferResult]] Search(SitePecasEletricas.Models.PartSearchRequest) on controller SitePecasEletricas.Controllers.PartsController (SitePecasEletricas).
+[2026-03-31 23:23:23.122 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=controlador VehicleType=bike Voltage=48V Power=1000W ConnectorType=xt60 MaxPrice=600 IP=::1
+[2026-03-31 23:23:23.125 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=controlador Veiculo=bike Tensao=48V Potencia=1000W Conector=xt60 PrecoMax=600 CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:23:23.127 -03:00 DBG] SitePecasEletricas.Services.CacheService Cache miss: search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:23:23.132 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:23:23.135 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Catalogo carregado: 8 ofertas disponíveis. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:23:23.136 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de compatibilidade: 1/8 ofertas. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:23:23.137 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de qualidade (reputacao >= 3): 1 ofertas. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:23:23.138 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de preco maximo (600): 1/1 ofertas. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:23:23.140 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca concluida: 1 resultados em 11ms. MelhorScore=0.009 MenorPreco=349.9 CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:23:23.142 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 1 resultados para PieceName=controlador.
+[2026-03-31 23:23:23.143 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SitePecasEletricas.Models.PartOfferResult, SitePecasEletricas, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2026-03-31 23:23:23.144 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas) in 114.3041ms
+[2026-03-31 23:23:23.146 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:23:23.147 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/parts/search - 200 null application/json; charset=utf-8 125.7254ms
+[2026-03-31 23:23:59.733 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:23:59.737 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware The file /index.html was not modified
+[2026-03-31 23:23:59.739 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 304 null text/html 5.7509ms
+[2026-03-31 23:26:01.828 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:26:01.833 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 23:26:01.835 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 7605 text/html 6.7594ms
+[2026-03-31 23:26:09.132 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/parts/search - application/json 114
+[2026-03-31 23:26:09.136 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:26:09.137 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Search", controller = "Parts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IReadOnlyList`1[SitePecasEletricas.Models.PartOfferResult]] Search(SitePecasEletricas.Models.PartSearchRequest) on controller SitePecasEletricas.Controllers.PartsController (SitePecasEletricas).
+[2026-03-31 23:26:09.140 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=bateria VehicleType=bike Voltage=48V Power=960W ConnectorType=xt60 MaxPrice=2000 IP=::1
+[2026-03-31 23:26:09.142 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=bateria Veiculo=bike Tensao=48V Potencia=960W Conector=xt60 PrecoMax=2000 CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:26:09.145 -03:00 DBG] SitePecasEletricas.Services.CacheService Cache miss: search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:26:09.146 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:26:09.150 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Catalogo carregado: 8 ofertas disponíveis. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:26:09.152 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de compatibilidade: 2/8 ofertas. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:26:09.153 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de qualidade (reputacao >= 3): 1 ofertas. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:26:09.154 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de preco maximo (2000): 1/1 ofertas. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:26:09.155 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca concluida: 1 resultados em 9ms. MelhorScore=0.003 MenorPreco=1750.0 CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:26:09.157 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 1 resultados para PieceName=bateria.
+[2026-03-31 23:26:09.158 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SitePecasEletricas.Models.PartOfferResult, SitePecasEletricas, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2026-03-31 23:26:09.159 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas) in 19.3857ms
+[2026-03-31 23:26:09.160 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:26:09.161 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/parts/search - 200 null application/json; charset=utf-8 28.5295ms
+[2026-03-31 23:28:49.676 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:28:49.680 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware The file /index.html was not modified
+[2026-03-31 23:28:49.682 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 304 null text/html 5.7768ms
+[2026-03-31 23:30:40.150 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/api/health - null null
+[2026-03-31 23:30:40.152 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas)'
+[2026-03-31 23:30:40.153 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Get", controller = "Health"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] Get() on controller SitePecasEletricas.Controllers.HealthController (SitePecasEletricas).
+[2026-03-31 23:30:40.155 -03:00 DBG] SitePecasEletricas.Controllers.HealthController GET /api/health verificado. IP=::1
+[2026-03-31 23:30:40.156 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type '<>f__AnonymousType13`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[2026-03-31 23:30:40.157 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas) in 2.5624ms
+[2026-03-31 23:30:40.159 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.HealthController.Get (SitePecasEletricas)'
+[2026-03-31 23:30:40.160 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/api/health - 200 null application/json; charset=utf-8 9.9672ms
+[2026-03-31 23:31:27.243 -03:00 INF] Program SitePecasEletricas iniciando. Ambiente=Development Versao=.NET8.0.25
+[2026-03-31 23:31:27.918 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+[2026-03-31 23:31:28.060 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "part_offers" AS "p")
+[2026-03-31 23:31:28.117 -03:00 INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\Lucas Fernandes\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2026-03-31 23:31:28.167 -03:00 INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5212
+[2026-03-31 23:31:28.168 -03:00 INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+[2026-03-31 23:31:28.169 -03:00 INF] Microsoft.Hosting.Lifetime Hosting environment: Development
+[2026-03-31 23:31:28.171 -03:00 INF] Microsoft.Hosting.Lifetime Content root path: C:\SitePecasEletricas
+[2026-03-31 23:31:38.158 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Iniciando atualização do catálogo.
+[2026-03-31 23:31:38.163 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Iniciando coleta no Mercado Livre. Site=MLB Terms=4 MaxPerTerm=20
+[2026-03-31 23:31:38.166 -03:00 DBG] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre request. Term=controlador 48v bike eletrica URL="https://api.mercadolibre.com/sites/MLB/search?q=controlador 48v bike eletrica&limit=20"
+[2026-03-31 23:31:38.480 -03:00 WRN] SitePecasEletricas.Services.CatalogRefreshService Falha ao atualizar catálogo via API externa. Executando fallback CSV.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at SitePecasEletricas.Services.ExternalCatalogApiService.FetchFromMercadoLivreAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\ExternalCatalogApiService.cs:line 117
+   at SitePecasEletricas.Services.ExternalCatalogApiService.FetchOffersAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\ExternalCatalogApiService.cs:line 37
+   at SitePecasEletricas.Services.CatalogRefreshService.RefreshAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\CatalogRefreshService.cs:line 46
+[2026-03-31 23:31:38.498 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Usando fallback CSV: C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:31:38.500 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Iniciando importação CSV. Arquivo=C:\SitePecasEletricas\data/offers.csv SubstituirExistentes=true
+[2026-03-31 23:31:38.513 -03:00 DBG] SitePecasEletricas.Services.CatalogImportService CSV lido: 9 linhas (incluindo cabeçalho). Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:31:38.549 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM "part_offers" AS "p"
+[2026-03-31 23:31:38.576 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:31:38.713 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:38.721 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:38.724 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:38.726 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:38.729 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:38.731 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:38.733 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:38.735 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:38.749 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Catálogo anterior removido: 8 ofertas excluídas.
+[2026-03-31 23:31:38.773 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 10), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:38.783 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 8), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:38.788 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 5), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 20), @p4='?' (Size = 10), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:38.791 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:38.794 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:38.797 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:38.799 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 25), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:38.802 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:38.811 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Importação CSV concluída: 8/8 ofertas importadas. Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:31:38.813 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Catálogo atualizado via CSV: 8 ofertas em 652ms.
+[2026-03-31 23:31:38.815 -03:00 INF] SitePecasEletricas.Services.CacheService Removed 0 cache entries with prefix: search:
+[2026-03-31 23:31:38.816 -03:00 DBG] SitePecasEletricas.Services.CatalogRefreshService Cache de buscas invalidado após atualização do catálogo.
+[2026-03-31 23:31:38.817 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshHostedService Atualizacao periodica concluida com 8 registros.
+[2026-03-31 23:31:43.154 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/admin/generate-token - application/json 35
+[2026-03-31 23:31:43.176 -03:00 WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware Failed to determine the https port for redirect.
+[2026-03-31 23:31:43.204 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.AdminController.GenerateToken (SitePecasEletricas)'
+[2026-03-31 23:31:43.214 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "GenerateToken", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GenerateToken(SitePecasEletricas.Controllers.GenerateTokenRequest) on controller SitePecasEletricas.Controllers.AdminController (SitePecasEletricas).
+[2026-03-31 23:31:43.256 -03:00 INF] SitePecasEletricas.Controllers.AdminController Novo token JWT gerado para admin.
+[2026-03-31 23:31:43.260 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type '<>f__AnonymousType1`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[2026-03-31 23:31:43.269 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.AdminController.GenerateToken (SitePecasEletricas) in 49.2806ms
+[2026-03-31 23:31:43.271 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.AdminController.GenerateToken (SitePecasEletricas)'
+[2026-03-31 23:31:43.274 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/admin/generate-token - 200 null application/json; charset=utf-8 121.1947ms
+[2026-03-31 23:31:43.281 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/admin/refresh-now - application/x-www-form-urlencoded 0
+[2026-03-31 23:31:43.323 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.AdminController.RefreshNow (SitePecasEletricas)'
+[2026-03-31 23:31:43.331 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "RefreshNow", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object]] RefreshNow(System.Threading.CancellationToken) on controller SitePecasEletricas.Controllers.AdminController (SitePecasEletricas).
+[2026-03-31 23:31:43.341 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Iniciando atualização do catálogo.
+[2026-03-31 23:31:43.343 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Iniciando coleta no Mercado Livre. Site=MLB Terms=4 MaxPerTerm=20
+[2026-03-31 23:31:43.344 -03:00 DBG] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre request. Term=controlador 48v bike eletrica URL="https://api.mercadolibre.com/sites/MLB/search?q=controlador 48v bike eletrica&limit=20"
+[2026-03-31 23:31:43.503 -03:00 WRN] SitePecasEletricas.Services.CatalogRefreshService Falha ao atualizar catálogo via API externa. Executando fallback CSV.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at SitePecasEletricas.Services.ExternalCatalogApiService.FetchFromMercadoLivreAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\ExternalCatalogApiService.cs:line 117
+   at SitePecasEletricas.Services.ExternalCatalogApiService.FetchOffersAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\ExternalCatalogApiService.cs:line 37
+   at SitePecasEletricas.Services.CatalogRefreshService.RefreshAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\CatalogRefreshService.cs:line 46
+[2026-03-31 23:31:43.508 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Usando fallback CSV: C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:31:43.509 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Iniciando importação CSV. Arquivo=C:\SitePecasEletricas\data/offers.csv SubstituirExistentes=true
+[2026-03-31 23:31:43.511 -03:00 DBG] SitePecasEletricas.Services.CatalogImportService CSV lido: 9 linhas (incluindo cabeçalho). Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:31:43.556 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM "part_offers" AS "p"
+[2026-03-31 23:31:43.559 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:31:43.562 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:43.564 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:43.566 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:43.568 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:43.570 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:43.572 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:43.574 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:43.576 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:31:43.583 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Catálogo anterior removido: 8 ofertas excluídas.
+[2026-03-31 23:31:43.589 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 10), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:43.591 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 8), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:43.594 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 5), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 20), @p4='?' (Size = 10), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:43.597 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:43.599 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:43.602 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:43.605 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 25), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:43.608 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:31:43.611 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Importação CSV concluída: 8/8 ofertas importadas. Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:31:43.612 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Catálogo atualizado via CSV: 8 ofertas em 269ms.
+[2026-03-31 23:31:43.614 -03:00 INF] SitePecasEletricas.Services.CacheService Removed 0 cache entries with prefix: search:
+[2026-03-31 23:31:43.615 -03:00 DBG] SitePecasEletricas.Services.CatalogRefreshService Cache de buscas invalidado após atualização do catálogo.
+[2026-03-31 23:31:43.616 -03:00 INF] SitePecasEletricas.Controllers.AdminController Refresh manual concluido: 8 ofertas
+[2026-03-31 23:31:43.618 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type '<>f__AnonymousType3`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[2026-03-31 23:31:43.624 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.AdminController.RefreshNow (SitePecasEletricas) in 290.0258ms
+[2026-03-31 23:31:43.626 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.AdminController.RefreshNow (SitePecasEletricas)'
+[2026-03-31 23:31:43.630 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/admin/refresh-now - 200 null application/json; charset=utf-8 349.0147ms
+[2026-03-31 23:33:21.456 -03:00 INF] Program SitePecasEletricas iniciando. Ambiente=Development Versao=.NET8.0.25
+[2026-03-31 23:33:21.958 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+[2026-03-31 23:33:22.088 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "part_offers" AS "p")
+[2026-03-31 23:33:22.146 -03:00 INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\Lucas Fernandes\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2026-03-31 23:33:22.188 -03:00 INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5212
+[2026-03-31 23:33:22.190 -03:00 INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+[2026-03-31 23:33:22.190 -03:00 INF] Microsoft.Hosting.Lifetime Hosting environment: Development
+[2026-03-31 23:33:22.191 -03:00 INF] Microsoft.Hosting.Lifetime Content root path: C:\SitePecasEletricas
+[2026-03-31 23:33:32.184 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Iniciando atualização do catálogo.
+[2026-03-31 23:33:32.193 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Iniciando coleta no Mercado Livre. Site=MLB Terms=4 MaxPerTerm=20
+[2026-03-31 23:33:32.197 -03:00 DBG] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre request. Term=controlador 48v bike eletrica URL="https://api.mercadolibre.com/sites/MLB/search?q=controlador 48v bike eletrica&limit=20"
+[2026-03-31 23:33:32.480 -03:00 WRN] SitePecasEletricas.Services.CatalogRefreshService Falha ao atualizar catálogo via API externa. Executando fallback CSV.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at SitePecasEletricas.Services.ExternalCatalogApiService.FetchFromMercadoLivreAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\ExternalCatalogApiService.cs:line 121
+   at SitePecasEletricas.Services.ExternalCatalogApiService.FetchOffersAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\ExternalCatalogApiService.cs:line 37
+   at SitePecasEletricas.Services.CatalogRefreshService.RefreshAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\CatalogRefreshService.cs:line 46
+[2026-03-31 23:33:32.498 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Usando fallback CSV: C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:33:32.500 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Iniciando importação CSV. Arquivo=C:\SitePecasEletricas\data/offers.csv SubstituirExistentes=true
+[2026-03-31 23:33:32.503 -03:00 DBG] SitePecasEletricas.Services.CatalogImportService CSV lido: 9 linhas (incluindo cabeçalho). Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:33:32.539 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM "part_offers" AS "p"
+[2026-03-31 23:33:32.569 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:33:32.704 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:32.712 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:32.715 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:32.716 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:32.718 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:32.721 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:32.723 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:32.725 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:32.751 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Catálogo anterior removido: 8 ofertas excluídas.
+[2026-03-31 23:33:32.774 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 10), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:32.785 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 8), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:32.788 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 5), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 20), @p4='?' (Size = 10), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:32.791 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:32.794 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:32.797 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:32.799 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 25), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:32.802 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:32.812 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Importação CSV concluída: 8/8 ofertas importadas. Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:33:32.814 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Catálogo atualizado via CSV: 8 ofertas em 628ms.
+[2026-03-31 23:33:32.816 -03:00 INF] SitePecasEletricas.Services.CacheService Removed 0 cache entries with prefix: search:
+[2026-03-31 23:33:32.818 -03:00 DBG] SitePecasEletricas.Services.CatalogRefreshService Cache de buscas invalidado após atualização do catálogo.
+[2026-03-31 23:33:32.818 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshHostedService Atualizacao periodica concluida com 8 registros.
+[2026-03-31 23:33:36.616 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/admin/generate-token - application/json 35
+[2026-03-31 23:33:36.639 -03:00 WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware Failed to determine the https port for redirect.
+[2026-03-31 23:33:36.665 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.AdminController.GenerateToken (SitePecasEletricas)'
+[2026-03-31 23:33:36.675 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "GenerateToken", controller = "Admin"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object] GenerateToken(SitePecasEletricas.Controllers.GenerateTokenRequest) on controller SitePecasEletricas.Controllers.AdminController (SitePecasEletricas).
+[2026-03-31 23:33:36.715 -03:00 INF] SitePecasEletricas.Controllers.AdminController Novo token JWT gerado para admin.
+[2026-03-31 23:33:36.719 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type '<>f__AnonymousType1`3[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[2026-03-31 23:33:36.729 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.AdminController.GenerateToken (SitePecasEletricas) in 48.2042ms
+[2026-03-31 23:33:36.732 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.AdminController.GenerateToken (SitePecasEletricas)'
+[2026-03-31 23:33:36.734 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/admin/generate-token - 200 null application/json; charset=utf-8 118.8259ms
+[2026-03-31 23:33:36.740 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/admin/refresh-now - application/x-www-form-urlencoded 0
+[2026-03-31 23:33:36.778 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.AdminController.RefreshNow (SitePecasEletricas)'
+[2026-03-31 23:33:36.784 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "RefreshNow", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Object]] RefreshNow(System.Threading.CancellationToken) on controller SitePecasEletricas.Controllers.AdminController (SitePecasEletricas).
+[2026-03-31 23:33:36.794 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Iniciando atualização do catálogo.
+[2026-03-31 23:33:36.795 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Iniciando coleta no Mercado Livre. Site=MLB Terms=4 MaxPerTerm=20
+[2026-03-31 23:33:36.797 -03:00 DBG] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre request. Term=controlador 48v bike eletrica URL="https://api.mercadolibre.com/sites/MLB/search?q=controlador 48v bike eletrica&limit=20"
+[2026-03-31 23:33:36.952 -03:00 WRN] SitePecasEletricas.Services.CatalogRefreshService Falha ao atualizar catálogo via API externa. Executando fallback CSV.
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 403 (Forbidden).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at SitePecasEletricas.Services.ExternalCatalogApiService.FetchFromMercadoLivreAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\ExternalCatalogApiService.cs:line 121
+   at SitePecasEletricas.Services.ExternalCatalogApiService.FetchOffersAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\ExternalCatalogApiService.cs:line 37
+   at SitePecasEletricas.Services.CatalogRefreshService.RefreshAsync(CancellationToken cancellationToken) in C:\SitePecasEletricas\Services\CatalogRefreshService.cs:line 46
+[2026-03-31 23:33:36.956 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Usando fallback CSV: C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:33:36.957 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Iniciando importação CSV. Arquivo=C:\SitePecasEletricas\data/offers.csv SubstituirExistentes=true
+[2026-03-31 23:33:36.959 -03:00 DBG] SitePecasEletricas.Services.CatalogImportService CSV lido: 9 linhas (incluindo cabeçalho). Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:33:37.003 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM "part_offers" AS "p"
+[2026-03-31 23:33:37.007 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:33:37.010 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:37.012 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:37.015 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:37.017 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:37.019 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:37.021 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:37.024 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:37.026 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:33:37.033 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Catálogo anterior removido: 8 ofertas excluídas.
+[2026-03-31 23:33:37.036 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 10), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 8)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:37.039 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 8), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:37.042 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 5), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 20), @p4='?' (Size = 10), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:37.045 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:37.047 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 30), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:37.050 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 26), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:37.052 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 25), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:37.055 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 4), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 22), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 10), @p9='?' (Size = 36), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:33:37.059 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Importação CSV concluída: 8/8 ofertas importadas. Arquivo=C:\SitePecasEletricas\data/offers.csv
+[2026-03-31 23:33:37.060 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Catálogo atualizado via CSV: 8 ofertas em 264ms.
+[2026-03-31 23:33:37.061 -03:00 INF] SitePecasEletricas.Services.CacheService Removed 0 cache entries with prefix: search:
+[2026-03-31 23:33:37.062 -03:00 DBG] SitePecasEletricas.Services.CatalogRefreshService Cache de buscas invalidado após atualização do catálogo.
+[2026-03-31 23:33:37.063 -03:00 INF] SitePecasEletricas.Controllers.AdminController Refresh manual concluido: 8 ofertas
+[2026-03-31 23:33:37.065 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type '<>f__AnonymousType3`3[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[2026-03-31 23:33:37.072 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.AdminController.RefreshNow (SitePecasEletricas) in 284.4555ms
+[2026-03-31 23:33:37.075 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.AdminController.RefreshNow (SitePecasEletricas)'
+[2026-03-31 23:33:37.079 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/admin/refresh-now - 200 null application/json; charset=utf-8 338.0779ms
+[2026-03-31 23:34:39.723 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:34:39.745 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware The file /index.html was not modified
+[2026-03-31 23:34:39.747 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 304 null text/html 23.5754ms
+[2026-03-31 23:34:44.540 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/parts/search - application/json 114
+[2026-03-31 23:34:44.545 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:34:44.547 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Search", controller = "Parts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IReadOnlyList`1[SitePecasEletricas.Models.PartOfferResult]] Search(SitePecasEletricas.Models.PartSearchRequest) on controller SitePecasEletricas.Controllers.PartsController (SitePecasEletricas).
+[2026-03-31 23:34:44.558 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=bateria VehicleType=bike Voltage=48V Power=960W ConnectorType=xt60 MaxPrice=2000 IP=::1
+[2026-03-31 23:34:44.562 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=bateria Veiculo=bike Tensao=48V Potencia=960W Conector=xt60 PrecoMax=2000 CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:34:44.566 -03:00 DBG] SitePecasEletricas.Services.CacheService Cache miss: search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:34:44.573 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:34:44.577 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Catalogo carregado: 8 ofertas disponíveis. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:34:44.580 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de compatibilidade: 2/8 ofertas. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:34:44.583 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de qualidade (reputacao >= 3): 1 ofertas. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:34:44.584 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de preco maximo (2000): 1/1 ofertas. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:34:44.588 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca concluida: 1 resultados em 20ms. MelhorScore=0.003 MenorPreco=1750.0 CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:34:44.591 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 1 resultados para PieceName=bateria.
+[2026-03-31 23:34:44.592 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[SitePecasEletricas.Models.PartOfferResult, SitePecasEletricas, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[2026-03-31 23:34:44.605 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas) in 55.6877ms
+[2026-03-31 23:34:44.607 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:34:44.608 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/parts/search - 200 null application/json; charset=utf-8 68.3371ms
+[2026-03-31 23:52:47.844 -03:00 INF] Program SitePecasEletricas iniciando. Ambiente=Development Versao=.NET8.0.25
+[2026-03-31 23:52:48.451 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+[2026-03-31 23:52:48.590 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "part_offers" AS "p")
+[2026-03-31 23:52:48.706 -03:00 INF] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager User profile is available. Using 'C:\Users\Lucas Fernandes\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[2026-03-31 23:52:48.762 -03:00 INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5212
+[2026-03-31 23:52:48.764 -03:00 INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+[2026-03-31 23:52:48.765 -03:00 INF] Microsoft.Hosting.Lifetime Hosting environment: Development
+[2026-03-31 23:52:48.766 -03:00 INF] Microsoft.Hosting.Lifetime Content root path: C:\SitePecasEletricas
+[2026-03-31 23:52:58.751 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Iniciando atualização do catálogo.
+[2026-03-31 23:52:58.757 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Iniciando coleta no Mercado Livre. Site=MLB Terms=4 MaxPerTerm=20
+[2026-03-31 23:52:58.760 -03:00 DBG] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre request. Term=controlador 48v bike eletrica URL="https://api.mercadolibre.com/sites/MLB/search?q=controlador 48v bike eletrica&limit=20"
+[2026-03-31 23:52:59.062 -03:00 WRN] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre API retornou 403 para o termo controlador 48v bike eletrica. Usando fallback web scraping.
+[2026-03-31 23:52:59.478 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:52:59.535 -03:00 WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware Failed to determine the https port for redirect.
+[2026-03-31 23:52:59.691 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 23:52:59.703 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 8722 text/html 225.842ms
+[2026-03-31 23:53:00.525 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Fallback web Mercado Livre retornou 20 ofertas para termo controlador 48v bike eletrica.
+[2026-03-31 23:53:00.527 -03:00 DBG] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre request. Term=bateria 48v bike eletrica URL="https://api.mercadolibre.com/sites/MLB/search?q=bateria 48v bike eletrica&limit=20"
+[2026-03-31 23:53:00.684 -03:00 WRN] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre API retornou 403 para o termo bateria 48v bike eletrica. Usando fallback web scraping.
+[2026-03-31 23:53:02.290 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Fallback web Mercado Livre retornou 20 ofertas para termo bateria 48v bike eletrica.
+[2026-03-31 23:53:02.293 -03:00 DBG] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre request. Term=carregador 48v bike eletrica URL="https://api.mercadolibre.com/sites/MLB/search?q=carregador 48v bike eletrica&limit=20"
+[2026-03-31 23:53:02.446 -03:00 WRN] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre API retornou 403 para o termo carregador 48v bike eletrica. Usando fallback web scraping.
+[2026-03-31 23:53:04.778 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Fallback web Mercado Livre retornou 20 ofertas para termo carregador 48v bike eletrica.
+[2026-03-31 23:53:04.780 -03:00 DBG] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre request. Term=controlador patinete eletrico URL="https://api.mercadolibre.com/sites/MLB/search?q=controlador patinete eletrico&limit=20"
+[2026-03-31 23:53:04.932 -03:00 WRN] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre API retornou 403 para o termo controlador patinete eletrico. Usando fallback web scraping.
+[2026-03-31 23:53:07.045 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Fallback web Mercado Livre retornou 20 ofertas para termo controlador patinete eletrico.
+[2026-03-31 23:53:07.047 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre retornou 80 ofertas mapeadas.
+[2026-03-31 23:53:07.049 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Substituindo catálogo completo: 80 novas ofertas.
+[2026-03-31 23:53:07.079 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM "part_offers" AS "p"
+[2026-03-31 23:53:07.106 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:53:07.226 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:53:07.233 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:53:07.237 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:53:07.239 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:53:07.241 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:53:07.243 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:53:07.245 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:53:07.247 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "part_offers"
+WHERE "Id" = @p0
+RETURNING 1;
+[2026-03-31 23:53:07.268 -03:00 DBG] SitePecasEletricas.Services.CatalogImportService 8 ofertas antigas removidas do banco.
+[2026-03-31 23:53:07.289 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1201), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.299 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 58), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1063), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.303 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 55), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 253), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.306 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 58), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 259), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.309 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 74), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 270), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.312 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (1ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 260), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.315 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 50), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 250), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.318 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 56), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 257), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.321 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 58), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 259), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.324 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 50), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 252), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.327 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 56), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 259), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.330 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 51), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 253), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.333 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 57), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 256), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.335 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 50), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 252), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.338 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 49), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 251), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.340 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 69), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 268), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.343 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 49), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 251), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.346 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 56), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 258), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.348 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.351 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 262), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.353 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 54), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1326), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.356 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 56), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1342), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.358 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 55), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1366), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.361 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 53), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1336), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.364 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.366 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 56), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 258), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.369 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 70), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 267), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.371 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 106), @p4='?' (Size = 7), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 304), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.374 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 260), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.376 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 53), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 256), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.379 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 55), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 258), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.381 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 48), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 251), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.384 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 54), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1345), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.387 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1373), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.389 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 56), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1333), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.392 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1333), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.394 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 7), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 262), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.397 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 259), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.400 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 56), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 259), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.402 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 256), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.405 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 48), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1315), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.407 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 71), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 269), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.410 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 259), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.413 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.415 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.418 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 92), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 289), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.420 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.423 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 58), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 259), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.425 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 53), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 255), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.428 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.430 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 16), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 255), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.433 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 58), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.435 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 58), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 260), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.438 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 55), @p4='?' (Size = 10), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 254), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.440 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 56), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 258), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.443 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 57), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 260), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.445 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 58), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 260), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.448 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 262), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.450 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 10), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.453 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 7), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.455 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1317), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.458 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1319), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.460 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 57), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 1301), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.463 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 260), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.465 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 52), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 257), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.468 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 52), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 253), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.471 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 58), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 260), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.473 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 58), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 260), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.476 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 53), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 254), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.478 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.481 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 56), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 259), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.483 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 49), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 246), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.490 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 252), @p10='?' (DbType = DateTime), @p11='?' (Size = 8), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.493 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 55), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 258), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.496 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 256), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.499 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 52), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 244), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.502 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 60), @p4='?' (Size = 11), @p5='?' (Size = 4), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.505 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 52), @p4='?' (Size = 11), @p5='?', @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 252), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.507 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 256), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.510 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[@p0='?' (Size = 10), @p1='?' (DbType = Int32), @p2='?' (DbType = Boolean), @p3='?' (Size = 59), @p4='?' (Size = 11), @p5='?' (Size = 5), @p6='?' (DbType = Decimal), @p7='?' (DbType = Double), @p8='?' (Size = 16), @p9='?' (Size = 261), @p10='?' (DbType = DateTime), @p11='?' (Size = 4), @p12='?' (Size = 3)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "part_offers" ("ConnectorType", "DeliveryDays", "HasTechnicalDescription", "Name", "PieceName", "Power", "Price", "SellerReputation", "SourceName", "SourceUrl", "UpdatedAtUtc", "VehicleType", "Voltage")
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12)
+RETURNING "Id";
+[2026-03-31 23:53:07.521 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Catálogo substituído com sucesso: 80 ofertas salvas.
+[2026-03-31 23:53:07.523 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Catálogo atualizado via API externa: 80 ofertas em 8769ms.
+[2026-03-31 23:53:07.524 -03:00 INF] SitePecasEletricas.Services.CacheService Removed 0 cache entries with prefix: search:
+[2026-03-31 23:53:07.525 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshHostedService Atualizacao periodica concluida com 80 registros.
+[2026-03-31 23:54:45.157 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:54:45.179 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 23:54:45.182 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 10132 text/html 24.8913ms
+[2026-03-31 23:54:56.720 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:54:56.782 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 23:54:56.786 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 10132 text/html 65.6498ms
+[2026-03-31 23:56:12.844 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/parts/search - application/json 114
+[2026-03-31 23:56:12.852 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:56:12.866 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Search", controller = "Parts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IReadOnlyList`1[SitePecasEletricas.Models.PartOfferResult]] Search(SitePecasEletricas.Models.PartSearchRequest) on controller SitePecasEletricas.Controllers.PartsController (SitePecasEletricas).
+[2026-03-31 23:56:12.892 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=bateria VehicleType=bike Voltage=48V Power=960W ConnectorType=xt60 MaxPrice=2000 IP=::1
+[2026-03-31 23:56:12.898 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=bateria Veiculo=bike Tensao=48V Potencia=960W Conector=xt60 PrecoMax=2000 CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:56:12.901 -03:00 DBG] SitePecasEletricas.Services.CacheService Cache miss: search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:56:12.958 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:56:12.964 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Catalogo carregado: 80 ofertas disponíveis. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:56:12.971 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de compatibilidade: 0/80 ofertas. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:56:12.973 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de qualidade (reputacao >= 3): 0 ofertas. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:56:12.975 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de preco maximo (2000): 0/0 ofertas. CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:56:12.979 -03:00 WRN] SitePecasEletricas.Services.PartSearchService Nenhuma oferta encontrada para a busca. PieceName=bateria VehicleType=bike Elapsed=76ms CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:56:12.981 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 0 resultados para PieceName=bateria.
+[2026-03-31 23:56:12.984 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type 'SitePecasEletricas.Models.PartOfferResult[]'.
+[2026-03-31 23:56:13.001 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas) in 130.5074ms
+[2026-03-31 23:56:13.003 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:56:13.006 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/parts/search - 200 null application/json; charset=utf-8 161.8093ms
+[2026-03-31 23:56:14.771 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/parts/search - application/json 114
+[2026-03-31 23:56:14.778 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:56:14.780 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Search", controller = "Parts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IReadOnlyList`1[SitePecasEletricas.Models.PartOfferResult]] Search(SitePecasEletricas.Models.PartSearchRequest) on controller SitePecasEletricas.Controllers.PartsController (SitePecasEletricas).
+[2026-03-31 23:56:14.783 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=bateria VehicleType=bike Voltage=48V Power=960W ConnectorType=xt60 MaxPrice=2000 IP=::1
+[2026-03-31 23:56:14.785 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=bateria Veiculo=bike Tensao=48V Potencia=960W Conector=xt60 PrecoMax=2000 CacheKey=search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:56:14.787 -03:00 DBG] SitePecasEletricas.Services.CacheService Cache hit: search:bateria|bike|48v|960w|xt60|2000,00
+[2026-03-31 23:56:14.788 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 0 resultados para PieceName=bateria.
+[2026-03-31 23:56:14.792 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type 'SitePecasEletricas.Models.PartOfferResult[]'.
+[2026-03-31 23:56:14.795 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas) in 13.0088ms
+[2026-03-31 23:56:14.796 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:56:14.797 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/parts/search - 200 null application/json; charset=utf-8 26.1526ms
+[2026-03-31 23:56:19.090 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 POST http://localhost:5212/api/parts/search - application/json 118
+[2026-03-31 23:56:19.094 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executing endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:56:19.095 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Route matched with {action = "Search", controller = "Parts"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IReadOnlyList`1[SitePecasEletricas.Models.PartOfferResult]] Search(SitePecasEletricas.Models.PartSearchRequest) on controller SitePecasEletricas.Controllers.PartsController (SitePecasEletricas).
+[2026-03-31 23:56:19.099 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=controlador VehicleType=bike Voltage=48V Power=1000W ConnectorType=xt60 MaxPrice=600 IP=::1
+[2026-03-31 23:56:19.103 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=controlador Veiculo=bike Tensao=48V Potencia=1000W Conector=xt60 PrecoMax=600 CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:56:19.109 -03:00 DBG] SitePecasEletricas.Services.CacheService Cache miss: search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:56:19.111 -03:00 INF] Microsoft.EntityFrameworkCore.Database.Command Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."Id", "p"."ConnectorType", "p"."DeliveryDays", "p"."HasTechnicalDescription", "p"."Name", "p"."PieceName", "p"."Power", "p"."Price", "p"."SellerReputation", "p"."SourceName", "p"."SourceUrl", "p"."UpdatedAtUtc", "p"."VehicleType", "p"."Voltage"
+FROM "part_offers" AS "p"
+[2026-03-31 23:56:19.114 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Catalogo carregado: 80 ofertas disponíveis. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:56:19.115 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de compatibilidade: 0/80 ofertas. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:56:19.116 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de qualidade (reputacao >= 3): 0 ofertas. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:56:19.117 -03:00 DBG] SitePecasEletricas.Services.PartSearchService Apos filtro de preco maximo (600): 0/0 ofertas. CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:56:19.119 -03:00 WRN] SitePecasEletricas.Services.PartSearchService Nenhuma oferta encontrada para a busca. PieceName=controlador VehicleType=bike Elapsed=9ms CacheKey=search:controlador|bike|48v|1000w|xt60|600,00
+[2026-03-31 23:56:19.123 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 0 resultados para PieceName=controlador.
+[2026-03-31 23:56:19.125 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor Executing OkObjectResult, writing value of type 'SitePecasEletricas.Models.PartOfferResult[]'.
+[2026-03-31 23:56:19.126 -03:00 INF] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker Executed action SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas) in 28.4742ms
+[2026-03-31 23:56:19.127 -03:00 INF] Microsoft.AspNetCore.Routing.EndpointMiddleware Executed endpoint 'SitePecasEletricas.Controllers.PartsController.Search (SitePecasEletricas)'
+[2026-03-31 23:56:19.128 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 POST http://localhost:5212/api/parts/search - 200 null application/json; charset=utf-8 37.5749ms
+[2026-03-31 23:57:23.126 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/ - null null
+[2026-03-31 23:57:23.150 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/index.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\index.html'
+[2026-03-31 23:57:23.152 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/index.html - 200 10037 text/html 25.8365ms
+[2026-03-31 23:57:32.193 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request starting HTTP/1.1 GET http://localhost:5212/privacy.html - null null
+[2026-03-31 23:57:32.199 -03:00 INF] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware Sending file. Request path: '/privacy.html'. Physical path: 'C:\SitePecasEletricas\wwwroot\privacy.html'
+[2026-03-31 23:57:32.201 -03:00 INF] Microsoft.AspNetCore.Hosting.Diagnostics Request finished HTTP/1.1 GET http://localhost:5212/privacy.html - 200 1410 text/html 7.3064ms

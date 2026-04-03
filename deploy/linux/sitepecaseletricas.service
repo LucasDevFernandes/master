@@ -1,0 +1,17 @@
+[Unit]
+Description=Site Pecas Eletricas API
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/sitepecaseletricas
+ExecStart=/usr/bin/dotnet /opt/sitepecaseletricas/SitePecasEletricas.dll --urls http://0.0.0.0:5212
+Restart=always
+RestartSec=5
+KillSignal=SIGINT
+SyslogIdentifier=sitepecaseletricas
+User=www-data
+Environment=ASPNETCORE_ENVIRONMENT=Production
+Environment=Admin__ApiKey=trocar-esta-chave
+
+[Install]
+WantedBy=multi-user.target

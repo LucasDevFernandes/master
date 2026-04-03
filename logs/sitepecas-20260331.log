@@ -1,0 +1,25 @@
+[2026-03-31 23:59:04.762 -03:00 INF] Program SitePecasEletricas iniciando. Ambiente=Production Versao=.NET8.0.25
+[2026-03-31 23:59:05.706 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Iniciando importação CSV. Arquivo=C:\SitePecasEletricas\data\offers.csv SubstituirExistentes=true
+[2026-03-31 23:59:05.772 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Catálogo anterior removido: 0 ofertas excluídas.
+[2026-03-31 23:59:05.965 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Importação CSV concluída: 8/8 ofertas importadas. Arquivo=C:\SitePecasEletricas\data\offers.csv
+[2026-03-31 23:59:15.842 -03:00 WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware Failed to determine the https port for redirect.
+[2026-03-31 23:59:16.056 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Iniciando atualização do catálogo.
+[2026-03-31 23:59:16.061 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Iniciando coleta no Mercado Livre. Site=MLB Terms=4 MaxPerTerm=20
+[2026-03-31 23:59:16.361 -03:00 WRN] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre API retornou 403 para o termo controlador 48v bike eletrica. Usando fallback web scraping.
+[2026-03-31 23:59:17.954 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Fallback web Mercado Livre retornou 20 ofertas para termo controlador 48v bike eletrica.
+[2026-03-31 23:59:18.109 -03:00 WRN] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre API retornou 403 para o termo bateria 48v bike eletrica. Usando fallback web scraping.
+[2026-03-31 23:59:20.716 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Fallback web Mercado Livre retornou 20 ofertas para termo bateria 48v bike eletrica.
+[2026-03-31 23:59:20.871 -03:00 WRN] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre API retornou 403 para o termo carregador 48v bike eletrica. Usando fallback web scraping.
+[2026-03-31 23:59:23.292 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Fallback web Mercado Livre retornou 20 ofertas para termo carregador 48v bike eletrica.
+[2026-03-31 23:59:23.445 -03:00 WRN] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre API retornou 403 para o termo controlador patinete eletrico. Usando fallback web scraping.
+[2026-03-31 23:59:25.600 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Fallback web Mercado Livre retornou 20 ofertas para termo controlador patinete eletrico.
+[2026-03-31 23:59:25.602 -03:00 INF] SitePecasEletricas.Services.ExternalCatalogApiService Mercado Livre retornou 80 ofertas mapeadas.
+[2026-03-31 23:59:25.604 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Substituindo catálogo completo: 80 novas ofertas.
+[2026-03-31 23:59:25.654 -03:00 INF] SitePecasEletricas.Services.CatalogImportService Catálogo substituído com sucesso: 80 ofertas salvas.
+[2026-03-31 23:59:25.656 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshService Catálogo atualizado via API externa: 80 ofertas em 9598ms.
+[2026-03-31 23:59:25.659 -03:00 INF] SitePecasEletricas.Services.CacheService Removed 0 cache entries with prefix: search:
+[2026-03-31 23:59:25.660 -03:00 INF] SitePecasEletricas.Services.CatalogRefreshHostedService Atualizacao periodica concluida com 80 registros.
+[2026-03-31 23:59:36.464 -03:00 INF] SitePecasEletricas.Controllers.PartsController POST /api/parts/search PieceName=bateria VehicleType=null Voltage=null Power=null ConnectorType=null MaxPrice=null IP=::1
+[2026-03-31 23:59:36.468 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca iniciada. Peca=bateria Veiculo=null Tensao=null Potencia=null Conector=null PrecoMax=null CacheKey=search:bateria|||||
+[2026-03-31 23:59:36.526 -03:00 INF] SitePecasEletricas.Services.PartSearchService Busca concluida: 3 resultados em 54ms. MelhorScore=0.03 MenorPreco=126400.0 CacheKey=search:bateria|||||
+[2026-03-31 23:59:36.530 -03:00 INF] SitePecasEletricas.Controllers.PartsController Busca retornou 3 resultados para PieceName=bateria.

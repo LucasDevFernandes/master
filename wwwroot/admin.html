@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard — WebPeças</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .admin-page { max-width: 1200px; margin: 0 auto; padding: 20px; }
+    .dashboard-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-bottom: 30px; }
+    .stat-card { background: white; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .stat-label { font-size: 0.85rem; color: #6b7280; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .stat-value { font-size: 2.2rem; font-weight: 800; color: #111827; }
+    .stat-detail { font-size: 0.8rem; color: #9ca3af; margin-top: 8px; }
+    .section { background: white; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+    .section h2 { margin-top: 0; font-size: 1.3rem; margin-bottom: 16px; }
+    .table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .table th { background: #f9fafb; padding: 12px; text-align: left; font-weight: 600; border-bottom: 1px solid #e5e7eb; }
+    .table td { padding: 12px; border-bottom: 1px solid #e5e7eb; }
+    .table tr:hover { background: #fafafa; }
+    .btn-row { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+    button.btn { padding: 10px 16px; background: #344e41; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+    button.btn:hover { background: #2a3f35; }
+    button.btn-secondary { background: #6b7280; }
+    button.btn-secondary:hover { background: #4b5563; }
+    .input-row { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; align-items: center; }
+    input, textarea { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-family: inherit; }
+    .error { color: #dc2626; }
+    .success { color: #16a34a; }
+    .loading { text-align: center; color: #6b7280; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="/">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="#f97316" stroke="#f97316" stroke-width="0.5" stroke-linejoin="round"/>
+        </svg>
+        WebPeças
+      </a>
+      <span class="nav-tagline">Admin Dashboard</span>
+    </div>
+  </nav>
+
+  <main class="admin-page">
+    <h1 style="margin-bottom: 8px;">📊 Dashboard Admin</h1>
+    <p style="color: #6b7280; margin-bottom: 24px;">Gerenciamento e monitoramento do catálogo</p>
+
+    <!-- Autenticação -->
+    <div class="section" id="auth-section">
+      <h2>🔐 Autenticação</h2>
+      <div class="input-row">
+        <input id="jwt-token" type="password" placeholder="Cole aqui seu JWT token" style="flex: 1; max-width: 400px;">
+        <button class="btn" onclick="saveToken()">Salvar Token</button>
+      </div>
+      <div id="auth-status" class="loading">Clique em "Gerar Token" abaixo ou cole existente</div>
+    </div>
+
+    <!-- Operações -->
+    <div class="section">
+      <h2>⚙️ Operações</h2>
+      <div class="btn-row">
+        <button class="btn" onclick="refreshCatalog()">🔄 Atualizar Catálogo Agora</button>
+        <button class="btn btn-secondary" onclick="generateNewToken()">🔑 Gerar Novo Token</button>
+      </div>
+      <div id="operations-status" class="loading"></div>
+    </div>
+
+    <!-- Stats -->
+    <h2 style="margin-top: 32px; margin-bottom: 16px;">📈 Estatísticas do Catálogo</h2>
+    <div class="dashboard-grid" id="dashboard-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total de Ofertas</div>
+        <div class="stat-value" id="stat-total">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Bikes</div>
+        <div class="stat-value" id="stat-bikes">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Motos</div>
+        <div class="stat-value" id="stat-motos">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Patinetes</div>
+        <div class="stat-value" id="stat-patinetes">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Preço Médio</div>
+        <div class="stat-value" id="stat-avg-price">—</div>
+        <div class="stat-detail" id="stat-price-range"></div>
+      </div>
+    </div>
+
+    <!-- Peças Principais -->
+    <div class="section">
+      <h2>🔝 Peças Mais Comuns</h2>
+      <div id="top-pieces" class="loading">Carregando...</div>
+    </div>
+
+    <!-- Lista de Ofertas -->
+    <div class="section">
+      <h2>📋 Ofertas (últimas 20)</h2>
+      <div id="offers-list" class="loading">Carregando...</div>
+    </div>
+
+  </main>
+
+  <script>
+    const API_BASE = "/api";
+
+    function getToken() {
+      return localStorage.getItem("admin-jwt-token") || "";
+    }
+
+    function saveToken() {
+      const token = document.getElementById("jwt-token").value.trim();
+      if (!token) return alert("Cole um token válido");
+      localStorage.setItem("admin-jwt-token", token);
+      updateAuthStatus();
+      loadDashboard();
+    }
+
+    function updateAuthStatus() {
+      const token = getToken();
+      const status = document.getElementById("auth-status");
+      if (token) {
+        status.textContent = "✓ Autenticado";
+        status.className = "success";
+      } else {
+        status.textContent = "⚠ Sem token";
+        status.className = "error";
+      }
+    }
+
+    async function generateNewToken() {
+      const adminKey = prompt("Digite a chave admin para gerar um novo token:");
+      if (!adminKey) return;
+
+      try {
+        const res = await fetch(`${API_BASE}/admin/generate-token`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ adminApiKey: adminKey })
+        });
+
+        if (!res.ok) {
+          alert("Erro: Chave admin inválida");
+          return;
+        }
+
+        const data = await res.json();
+        document.getElementById("jwt-token").value = data.token;
+        saveToken();
+        alert("✓ Novo token gerado!");
+      } catch (e) {
+        alert("Erro ao gerar token: " + e.message);
+      }
+    }
+
+    async function refreshCatalog() {
+      const token = getToken();
+      if (!token) return alert("Primeiro autentique-se");
+
+      try {
+        document.getElementById("operations-status").textContent = "⏳ Atualizando...";
+        const res = await fetch(`${API_BASE}/admin/refresh-now`, {
+          method: "POST",
+          headers: { "Authorization": `Bearer ${token}` }
+        });
+
+        if (!res.ok) throw new Error("Erro ao atualizar");
+
+        const data = await res.json();
+        document.getElementById("operations-status").textContent = `✓ Catálogo atualizado: ${data.refreshedCount} ofertas`;
+        document.getElementById("operations-status").className = "success";
+        setTimeout(loadDashboard, 1000);
+      } catch (e) {
+        document.getElementById("operations-status").textContent = `❌ ${e.message}`;
+        document.getElementById("operations-status").className = "error";
+      }
+    }
+
+    async function loadDashboard() {
+      const token = getToken();
+      if (!token) return;
+
+      try {
+        const res = await fetch(`${API_BASE}/admin/dashboard`, {
+          headers: { "Authorization": `Bearer ${token}` }
+        });
+
+        if (!res.ok) throw new Error("Erro ao carregar dashboard");
+
+        const data = await res.json();
+
+        // Atualiza stats
+        document.getElementById("stat-total").textContent = data.totalOffers;
+
+        const byVehicle = {};
+        data.byVehicle.forEach(v => byVehicle[v.vehicleType] = v.count);
+
+        document.getElementById("stat-bikes").textContent = byVehicle.bike || 0;
+        document.getElementById("stat-motos").textContent = byVehicle.moto || 0;
+        document.getElementById("stat-patinetes").textContent = byVehicle.patinete || 0;
+
+        document.getElementById("stat-avg-price").textContent = `R$ ${data.priceStats.average.toFixed(2)}`;
+        document.getElementById("stat-price-range").textContent = 
+          `Min: R$ ${data.priceStats.min.toFixed(2)} / Max: R$ ${data.priceStats.max.toFixed(2)}`;
+
+        // Peças principais
+        let topPiecesHtml = "<table class='table'><tr><th>Peça</th><th>Quantidade</th></tr>";
+        data.topPieces.forEach(p => {
+          topPiecesHtml += `<tr><td>${p.pieceName}</td><td>${p.count}</td></tr>`;
+        });
+        topPiecesHtml += "</table>";
+        document.getElementById("top-pieces").innerHTML = topPiecesHtml;
+
+        // Ofertas
+        let offersHtml = "<table class='table'><tr><th>Nome</th><th>Peça</th><th>Preço</th><th>Veículo</th></tr>";
+        data.offers.slice(0, 20).forEach(o => {
+          offersHtml += `<tr><td>${o.name}</td><td>${o.pieceName}</td><td>R$ ${o.price.toFixed(2)}</td><td>${o.vehicleType}</td></tr>`;
+        });
+        offersHtml += "</table>";
+        document.getElementById("offers-list").innerHTML = offersHtml;
+
+      } catch (e) {
+        console.error(e);
+      }
+    }
+
+    // Inicializa
+    window.addEventListener("load", () => {
+      updateAuthStatus();
+      loadDashboard();
+      setInterval(loadDashboard, 30000); // Recarrega a cada 30s
+    });
+  </script>
+</body>
+</html>

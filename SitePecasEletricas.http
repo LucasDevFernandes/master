@@ -1,0 +1,35 @@
+@SitePecasEletricas_HostAddress = http://localhost:5212
+@AdminApiKey = trocar-esta-chave
+
+POST {{SitePecasEletricas_HostAddress}}/api/parts/search
+Content-Type: application/json
+
+{
+	"pieceName": "controlador",
+	"voltage": "48V",
+	"power": "1000W",
+	"connectorType": "xt60",
+	"vehicleType": "bike",
+	"maxPrice": 500
+}
+
+###
+
+POST {{SitePecasEletricas_HostAddress}}/api/admin/import-csv
+Content-Type: application/json
+X-Admin-Key: {{AdminApiKey}}
+
+{
+	"csvPath": "data/offers.csv",
+	"replaceExisting": true
+}
+
+###
+
+POST {{SitePecasEletricas_HostAddress}}/api/admin/refresh-now
+Content-Type: application/json
+X-Admin-Key: {{AdminApiKey}}
+
+{}
+
+###
